@@ -1,4 +1,5 @@
 # Orchestrated Multisource ETL
+Watch me build it live: [YouTube Video] (https://www.youtube.com/playlist?list=PLYC5RsEnBn9c)
 
 Loads a CSV, an API and a JSON file into PostgreSQL, builds a sales table and runs it all with Prefect.
 
